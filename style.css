@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@500&display=swap');
+
+body {
+  margin:0;
+  font-family:'Quicksand',sans-serif;
+  background: linear-gradient(270deg,#ffe6f2,#e6f7ff,#fff0ff);
+  background-size:600% 600%;
+  animation:bgMove 12s infinite alternate;
+}
+
+/* BACKGROUND ANIMATION */
+@keyframes bgMove {
+  0%{background-position:0%}
+  100%{background-position:100%}
+}
+
+/* ===== LANDING ===== */
+#landing {
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+}
+
+#enterBtn {
+  align-self:flex-start;
+  background:linear-gradient(45deg,#ff69b4,#ff1493);
+  color:white;
+  border:none;
+  border-radius:30px;
+  padding:10px 25px;
+  cursor:pointer;
+  transition:0.3s;
+}
+#enterBtn:hover {
+  transform:scale(1.2) rotate(-5deg);
+}
+
+.content p {
+  font-size:1.4em;
+  color:#444;
+  text-shadow:0 0 10px pink;
+}
+
+/* CONTACT */
+.contact {
+  color:#555;
+}
+
+/* ===== SHOP ===== */
+#shop {
+  display:none;
+  padding:20px;
+  text-align:center;
+}
+
+/* PRODUCTS */
+.card {
+  display:inline-block;
+  width:200px;
+  margin:15px;
+  padding:15px;
+  border-radius:25px;
+  background:white;
+  box-shadow:0 0 20px pink;
+  transition:0.4s;
+}
+.card:hover {
+  transform:scale(1.1) rotate(-2deg);
+}
+.card img {
+  width:100%;
+  border-radius:15px;
+}
+
+/* BUTTON */
+.card button {
+  margin-top:10px;
+  padding:10px;
+  border:none;
+  border-radius:20px;
+  background:#ff69b4;
+  color:white;
+  cursor:pointer;
+}
+
+/* CART */
+#cartBtn {
+  position:fixed;
+  top:20px;
+  right:20px;
+  background:#ff1493;
+  color:white;
+  border:none;
+  padding:10px;
+  border-radius:50%;
+}
+
+#cartBox {
+  position:fixed;
+  top:70px;
+  right:20px;
+  width:250px;
+  background:white;
+  border-radius:20px;
+  padding:10px;
+  display:none;
+}
+
+/* CONTACT BOTTOM */
+.bottom {
+  margin-top:50px;
+}
